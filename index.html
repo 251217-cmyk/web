@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>奶茶散策 MILKTEA Café | 浪浪中途與不限時寵物友善空間</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- 頂部導覽列 -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">奶茶散策 <span>MILKTEA Café</span></a>
+            
+            <button class="nav-toggle" aria-label="切換選單">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-menu">
+                <a href="#about">品牌故事</a>
+                <a href="#features">四大堅持</a>
+                <a href="#menu">人氣菜單</a>
+                <a href="#adoption">中途領養</a>
+                <a href="#rules">友善公約</a>
+            </nav>
+            <a href="#booking" class="btn btn-primary nav-cta">線上預約訂位</a>
+        </div>
+    </header>
+
+    <!-- Hero 主視覺區塊（引用照片） -->
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge">台中不限時寵物友善咖啡廳</span>
+                <h1>一杯特調鮮奶茶<br>一段與毛孩共度的溫柔時光</h1>
+                <p>結合浪兔中途救援、人寵共食餐點與動物福利衛教。在這裡，您可以放慢腳步，感受溫暖的毛孩陪伴。</p>
+                <div class="hero-actions">
+                    <a href="#booking" class="btn btn-primary">立即預約訂位</a>
+                    <a href="#adoption" class="btn btn-secondary">了解領養計畫</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="hero_banner.png" alt="店長奶茶與溫柔空間" class="responsive-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- 品牌故事（引用照片） -->
+    <section id="about" class="about section-padding">
+        <div class="container grid-2">
+            <div class="about-image">
+                <img src="about_rabbit.png" alt="救援浪兔奶茶的故事" class="responsive-img">
+            </div>
+            <div class="about-content">
+                <span class="section-subtitle">OUR STORY</span>
+                <h2>從一隻救援浪兔「奶茶」開始的溫柔散策</h2>
+                <p>「奶茶散策」的誕生，源自於店主一次偶然救援浪兔「奶茶」的經歷。我們希望打造一個不只是喝咖啡的地方，更是推廣「領養代替購買」與正確生命教育的溫暖基地。</p>
+                <p>店內設有獨立靜音專區與嚴格的放風互動規範，確保店長奶茶與待領養的浪兔夥伴能在無壓力、安全的環境下生活。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 四大核心堅持 -->
+    <section id="features" class="features section-padding bg-light">
+        <div class="container">
+            <div class="section-title text-center">
+                <span class="section-subtitle">WHY CHOOSE US</span>
+                <h2>我們的四大安心堅持</h2>
+            </div>
+            <div class="grid-4">
+                <div class="card feature-card">
+                    <div class="icon">🏠</div>
+                    <h3>浪兔中途與公益捐款</h3>
+                    <p>設立透明中途展示區，每售出指定招牌餐點即提撥部分盈餘作為救援基金。</p>
+                </div>
+                <div class="card feature-card">
+                    <div class="icon">🌿</div>
+                    <h3>低敏安全友善空間</h3>
+                    <p>全店配置醫療級空氣清淨機與獨立靜音放風區，落實三不原則照顧毛孩。</p>
+                </div>
+                <div class="card feature-card">
+                    <div class="icon">🥛</div>
+                    <h3>嚴選天然人用食材</h3>
+                    <p>使用台茶18號紅玉、小農鮮乳與天然無添加原料，美味與健康兼具。</p>
+                </div>
+                <div class="card feature-card">
+                    <div class="icon">🥗</div>
+                    <h3>專業寵物營養餐點</h3>
+                    <p>由專業寵物營養師指導研發，提供兔子/天竺鼠與犬貓專屬的無鹽無糖健康餐。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 人氣菜單 -->
+    <section id="menu" class="menu section-padding">
+        <div class="container">
+            <div class="section-title text-center">
+                <span class="section-subtitle">DELICIOUS & HEALTHY</span>
+                <h2>人氣特調與人寵餐點</h2>
+            </div>
+
+            <div class="menu-filters text-center">
+                <button class="filter-btn active" data-filter="all">全部餐點</button>
+                <button class="filter-btn" data-filter="drink">招牌特調</button>
+                <button class="filter-btn" data-filter="food">輕食甜點</button>
+                <button class="filter-btn" data-filter="pet">寵物專屬</button>
+            </div>
+
+            <div class="grid-3">
+                <div class="card menu-card" data-category="drink">
+                    <div class="menu-tag">公益特調</div>
+                    <h3>奶茶店長特調伯爵鮮奶茶</h3>
+                    <p class="price">$160</p>
+                    <p class="desc">嚴選台茶18號與伯爵茶底，搭配小農鮮乳與造型棉花糖。每杯提撥基金捐助救援。</p>
+                </div>
+                <div class="card menu-card" data-category="drink">
+                    <div class="menu-tag">獨家體驗</div>
+                    <h3>草莓兔兔雪絨厚奶蓋</h3>
+                    <p class="price">$170</p>
+                    <p class="desc">手工大湖草莓醬搭配綠茶與鹹甜厚奶蓋，帶來夢幻視覺與豐富層次。</p>
+                </div>
+                <div class="card menu-card" data-category="food">
+                    <div class="menu-tag">主廚推薦</div>
+                    <h3>兔兔胡蘿蔔咖哩雞肉飯</h3>
+                    <p class="price">$280</p>
+                    <p class="desc">萌趣兔子造型米飯，搭配甘口日式濃郁咖哩與新鮮彩椒蔬菜。</p>
+                </div>
+                <div class="card menu-card" data-category="food">
+                    <div class="menu-tag">人氣甜點</div>
+                    <h3>「奶茶的腳印」現烤雞蛋糕</h3>
+                    <p class="price">$130 / 5入</p>
+                    <p class="desc">外酥內軟的兔子與腳印造型雞蛋糕，可選卡士達、黑糖麻糬或苦甜巧克力內餡。</p>
+                </div>
+                <div class="card menu-card" data-category="pet">
+                    <div class="menu-tag">寵物專屬（兔/天）</div>
+                    <h3>鮮翠鮮果彩虹盤</h3>
+                    <p class="price">$100</p>
+                    <p class="desc">嚴選有機水培蔬菜與低糖新鮮水果切片，補充維生素與膳食纖維。</p>
+                </div>
+                <div class="card menu-card" data-category="pet">
+                    <div class="menu-tag">寵物專屬（犬貓）</div>
+                    <h3>蒸鮮無鹽雞胸肉切片</h3>
+                    <p class="price">$90</p>
+                    <p class="desc">低溫慢蒸鎖住肉汁，零鹽零添加，最純粹的優質蛋白質補充。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 中途領養與許願牆 -->
+    <section id="adoption" class="adoption section-padding bg-light">
+        <div class="container grid-2">
+            <div class="adoption-content">
+                <span class="section-subtitle">ADOPTION & EDUCATION</span>
+                <h2>浪兔尋家領養日 & 新手養成講座</h2>
+                <p>我們每月第三個週六下午定期舉辦「浪兔尋家領養日」，並每季舉辦「新手兔爸媽養成講座」，邀請特寵獸醫師與專業美容師傳授正確飼養知識。</p>
+                <ul class="check-list">
+                    <li>✓ 認養評估與一對一衛教諮詢</li>
+                    <li>✓ 憑領養證明來店享寵物餐 85 折或草餅贈品</li>
+                    <li>✓ 浪浪許願牆：每寫一張祝福，店家捐出 $1 元急難救助金</li>
+                </ul>
+                <a href="#adoption-contact" class="btn btn-primary">線上洽詢領養與講座</a>
+
+                <div class="wishwall-card card text-center">
+                    <h3>💌 浪浪許願牆</h3>
+                    <p>送出一朵小花祝福，店家即為浪浪捐出 $1 元急難救助金</p>
+                    <button id="wishBtn" class="btn btn-primary" style="margin-top:10px;">送出祝福 ❤️</button>
+                    <p class="wish-count-text">累積祝福次數：<span id="wishCount">1,280</span> 次</p>
+                </div>
+            </div>
+            <div class="adoption-image">
+                <img src="about_rabbit.png" alt="浪兔領養日現場" class="responsive-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- 友善入店公約 -->
+    <section id="rules" class="rules section-padding">
+        <div class="container">
+            <div class="section-title text-center">
+                <span class="section-subtitle">HOUSE RULES</span>
+                <h2>毛孩入店友善公約</h2>
+            </div>
+            <div class="grid-3">
+                <div class="card rule-card">
+                    <h3>1. 安全防護</h3>
+                    <p>請穿戴牽繩、胸背帶或放置於外出籠/推車內；狗狗與貓咪入場請穿戴禮貌帶或尿布。</p>
+                </div>
+                <div class="card rule-card">
+                    <h3>2. 三不原則</h3>
+                    <p>請共同遵守「不強行抱起、不開閃光燈拍照、不餵食人類餐點」，尊重毛孩意願。</p>
+                </div>
+                <div class="card rule-card">
+                    <h3>3. 自助補給站</h3>
+                    <p>店內免費提供寵物濕紙巾、除臭噴霧、防滑墊、滾輪黏毛器與乾淨飲水碗供借用。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 頁尾 -->
+    <footer class="footer">
+        <div class="container grid-3">
+            <div class="footer-info">
+                <h3>奶茶散策 MILKTEA Café</h3>
+                <p>📍 店址：台中市西屯區精誠路 132 巷 18 號 1 樓</p>
+                <p>⏰ 營業時間：11:30 – 20:30（每週二公休）</p>
+                <p>📞 預約專線：04-2328-9888</p>
+            </div>
+            <div class="footer-links">
+                <h4>快速連結</h4>
+                <ul>
+                    <li><a href="#about">品牌故事</a></li>
+                    <li><a href="#menu">餐點介紹</a></li>
+                    <li><a href="#adoption">領養日資訊</a></li>
+                    <li><a href="#rules">友善公約</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>關注我們</h4>
+                <p>LINE 官方帳號：<code>@milktea_cafe</code></p>
+                <p>Instagram：<code>@milktea_petcafe</code></p>
+                <p>Facebook：奶茶散策 MilkTea Cafe</p>
+            </div>
+        </div>
+
+        <div class="copyright text-center">
+            <p>&copy; 2026 奶茶散策 MILKTEA Café. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- 手機端固定底部行動列 -->
+    <div class="mobile-bottom-bar">
+        <a href="#booking" class="btn btn-primary">📅 線上預約訂位</a>
+        <a href="#adoption" class="btn btn-secondary">🐰 領養諮詢</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
